@@ -1,76 +1,120 @@
-<!-- HEADER CYBER CHINA FIXADO -->
+<!-- =============================== -->
+<!-- 🌸 VITÓRIA CAROLINE 🌸 -->
+<!-- =============================== -->
+
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:0d0d0d,50:ff0080,100:ff4ecd&text=✧%20Vitória%20Caroline%20✧&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Front-end%20Developer%20•%20Tech%20Explorer&descAlignY=55&descSize=18" width="1000/>
+  <img src="https://capsule-render.vercel.app/api?type=rect&height=180&color=0:3b1515,50:6b2424,100:8c2f2f&text=秋%20Code%20Universe&fontColor=f7e7d3&fontSize=42&animation=fadeIn" />
 </p>
 
-
-<h1 align="center">
-  🌸 Vitória Caroline 🌸
-</h1>
+<h1 align="center">⚡ 维托里亚 · Vitória Caroline ⚡</h1>
 
 <p align="center">
-  <em>ela/dela · Front-end Developer · Tech Explorer</em>
+  <em>ela/dela • Front-end Developer • Tech Explorer</em>
 </p>
 
----
-
-## 🐉 Sobre mim
-
-<img align="right" width="180" src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExb3l3dTR5N2R4d2ZlbXh5d2Y1c3Z6b3Bnd3h5dXZqZ2V6d3Y4ZzV2aiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/3o7TKtnuHOHHUjR38Y/giphy.gif"/>
-
-- 💻 Estudante de DSM  
-- 🎨 Apaixonada por UI moderna + estética visual  
-- ⚡ Criando projetos com identidade forte  
-- 🐳 Explorando Docker e ambiente Linux  
-- 🚀 Evoluindo todos os dias  
-
-📍 Indaiatuba/SP  
-
----
-
-## ⚡ Tech Stack
-
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,python,mysql,docker,linux,git,github" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black">
+  <img src="https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white">
+  <img src="https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white">
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white">
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white">
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black">
 </p>
 
 ---
 
-## 🌸 Projetos
+# ⚡ 关于我 • Sobre mim
 
-| Projeto | Descrição |
-|--------|----------|
-| 🎨 Portfolio | Meu portfólio pessoal |
-| 🐉 Pokémon Site | Projeto com Bootstrap |
-| ☕ Cafeteria jQuery | Cardápio interativo |
-| 🍁 Cafeteria | Landing page |
+<img align="right" width="220" src="https://media.giphy.com/media/3o7TKtnuHOHHUjR38Y/giphy.gif"/>
+
+- 💻 Estudante de Desenvolvimento de Software Multiplataforma (DSM)
+- 🎨 Focada em interfaces modernas e experiência do usuário
+- ⚡ Construindo projetos com identidade visual forte
+- 🐳 Explorando Docker e ambiente Linux
+- 🚀 Evoluindo constantemente como desenvolvedora
+- 🌸 Apaixonada por tecnologia e design
+
+📍 Indaiatuba/SP
+
+📧 carolineestudando@gmail.com
 
 ---
 
-## 📈 Contribuições
+# 🏮 Tecnologias
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ViCarolArt&bg_color=0d0d0d&color=ff4ecd&line=ff0080&point=ffffff&area=true&hide_border=true"/>
+  <img src="https://skillicons.dev/icons?i=html,css,js,python,mysql,docker,linux,git,github,vscode" />
 </p>
 
 ---
 
-## 🏮 Contato
+# 🦊 Projetos
+
+| Projeto | Descrição | Tecnologias |
+|----------|------------|-------------|
+| 🎨 Portfolio | Meu portfólio pessoal | HTML, CSS, JS |
+| 🐉 Pokémon Bootstrap | Site temático Pokémon | Bootstrap |
+| ☕ Cafeteria jQuery | Cardápio interativo | jQuery |
+| 🍁 Landing Page | Projeto responsivo | HTML, CSS |
+| 🌸 Estudos DSM | Exercícios e desafios | Diversas |
+
+---
+
+# 📊 Estatísticas
 
 <p align="center">
-  <a href="mailto:carolineestudando@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-ff0080?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
-  <a href="https://www.linkedin.com/in/vitoria-caroline-20532b269">
-    <img src="https://img.shields.io/badge/LinkedIn-ff4ecd?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="https://github.com/ViCarolArt">
-    <img src="https://img.shields.io/badge/GitHub-0d0d0d?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
+  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=ViCarolArt&show_icons=true&theme=radical&hide_border=true"/>
+
+  <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ViCarolArt&layout=compact&theme=radical&hide_border=true"/>
+</p>
+
+---
+
+# 📈 Contribuições
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ViCarolArt&bg_color=0d1117&color=ff4ecd&line=ff0080&point=ffffff&area=true&hide_border=true"/>
+</p>
+
+---
+
+# 🏆 Conquistas
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=ViCarolArt&theme=radical&no-frame=true&margin-w=10&row=1"/>
+</p>
+
+---
+
+# 🏮 Contato
+
+<p align="center">
+
+<a href="mailto:carolineestudando@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-ff0080?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+<a href="https://www.linkedin.com/in/vitoria-caroline-20532b269">
+<img src="https://img.shields.io/badge/LinkedIn-ff4ecd?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="https://github.com/ViCarolArt">
+<img src="https://img.shields.io/badge/GitHub-0d1117?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
 </p>
 
 ---
 
 <p align="center">
-  🌸 “Code like a dragon, design like a dream.” 🌸
+
+## 🌸 Code • Coffee • Create 🌸
+
+*"Code like a dragon, design like a dream."*
+
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:3b1515,50:6b2424,100:8c2f2f&height=120&section=footer"/>
 </p>
