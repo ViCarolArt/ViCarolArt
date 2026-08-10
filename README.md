@@ -1,120 +1,125 @@
-<!-- =============================== -->
-<!-- 🌸 VITÓRIA CAROLINE 🌸 -->
-<!-- =============================== -->
+<div align="center">
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&height=180&color=0:3b1515,50:6b2424,100:8c2f2f&text=秋%20Code%20Universe&fontColor=f7e7d3&fontSize=42&animation=fadeIn" />
-</p>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0a0f,50:5c1030,100:ff1e6f&height=200&section=header&text=%E7%B6%AD%E5%A4%9A%E5%88%A9%E4%BA%9E&fontColor=ffffff&fontSize=48&animation=fadeIn&fontAlignY=38&desc=Vit%C3%B3ria%20Caroline&descAlignY=58&descSize=20" alt="banner" width="100%"/>
 
-<h1 align="center">⚡ 维托里亚 · Vitória Caroline ⚡</h1>
+<img src="https://img.shields.io/badge/印-VC-ff1e6f?style=flat-square&labelColor=0a0a0f" alt="seal"/>
 
-<p align="center">
-  <em>ela/dela • Front-end Developer • Tech Explorer</em>
-</p>
+<sub>front-end developer ・ 前端开发者 ・ ela/dela</sub>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black">
-  <img src="https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white">
-  <img src="https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white">
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white">
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white">
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black">
-</p>
+</div>
 
----
+<br>
 
-# ⚡ 关于我 • Sobre mim
+<div align="center">
+<sub>「 代码如墨，界面如画 」</sub><br>
+<sub><em>o código é tinta, a interface é a pintura</em></sub>
+</div>
 
-<img align="right" width="220" src="https://media.giphy.com/media/3o7TKtnuHOHHUjR38Y/giphy.gif"/>
+<br>
+
+<div align="center">🏮 ────────────── 卷 · 壹 ────────────── 🏮</div>
+
+## 关于我 · About
+
+<table>
+<tr>
+<td width="65%" valign="top">
 
 - 💻 Estudante de Desenvolvimento de Software Multiplataforma (DSM)
-- 🎨 Focada em interfaces modernas e experiência do usuário
-- ⚡ Construindo projetos com identidade visual forte
+- 🎨 Interfaces com identidade visual forte — nada de padrão genérico
+- ⚡ Construindo projetos, um commit de cada vez
 - 🐳 Explorando Docker e ambiente Linux
-- 🚀 Evoluindo constantemente como desenvolvedora
-- 🌸 Apaixonada por tecnologia e design
+- 🌆 Estética: néon, tinta, contraste — 黑与粉 (preto e rosa)
 
-📍 Indaiatuba/SP
+📍 Indaiatuba/SP&nbsp;&nbsp;·&nbsp;&nbsp;📧 [carolineestudando@gmail.com](mailto:carolineestudando@gmail.com)
 
-📧 carolineestudando@gmail.com
+</td>
+<td width="35%" valign="top" align="center">
 
----
+```
+   ┌─────────────┐
+   │  祝  你  好  │
+   │             │
+   │   welcome   │
+   │   to my     │
+   │   universe  │
+   └─────────────┘
+```
 
-# 🏮 Tecnologias
+</td>
+</tr>
+</table>
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,python,mysql,docker,linux,git,github,vscode" />
-</p>
+<div align="center">🏮 ────────────── 卷 · 贰 ────────────── 🏮</div>
 
----
+## 技能 · Stack
 
-# 🦊 Projetos
+<div align="center">
 
-| Projeto | Descrição | Tecnologias |
-|----------|------------|-------------|
-| 🎨 Portfolio | Meu portfólio pessoal | HTML, CSS, JS |
-| 🐉 Pokémon Bootstrap | Site temático Pokémon | Bootstrap |
-| ☕ Cafeteria jQuery | Cardápio interativo | jQuery |
-| 🍁 Landing Page | Projeto responsivo | HTML, CSS |
-| 🌸 Estudos DSM | Exercícios e desafios | Diversas |
+<img src="https://img.shields.io/badge/JavaScript-000000?style=for-the-badge&logo=javascript&logoColor=FF1E6F" alt="JS"/>
+<img src="https://img.shields.io/badge/HTML5-000000?style=for-the-badge&logo=html5&logoColor=FF1E6F" alt="HTML"/>
+<img src="https://img.shields.io/badge/CSS3-000000?style=for-the-badge&logo=css3&logoColor=FF1E6F" alt="CSS"/>
+<img src="https://img.shields.io/badge/Python-000000?style=for-the-badge&logo=python&logoColor=FF1E6F" alt="Python"/>
+<img src="https://img.shields.io/badge/MySQL-000000?style=for-the-badge&logo=mysql&logoColor=FF1E6F" alt="MySQL"/>
+<img src="https://img.shields.io/badge/Docker-000000?style=for-the-badge&logo=docker&logoColor=FF1E6F" alt="Docker"/>
+<img src="https://img.shields.io/badge/Linux-000000?style=for-the-badge&logo=linux&logoColor=FF1E6F" alt="Linux"/>
+<img src="https://img.shields.io/badge/Git-000000?style=for-the-badge&logo=git&logoColor=FF1E6F" alt="Git"/>
 
----
+</div>
 
-# 📊 Estatísticas
+<div align="center">🏮 ────────────── 卷 · 叁 ────────────── 🏮</div>
 
-<p align="center">
-  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=ViCarolArt&show_icons=true&theme=radical&hide_border=true"/>
+## 项目卷 · Project Scroll
 
-  <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ViCarolArt&layout=compact&theme=radical&hide_border=true"/>
-</p>
+<div align="center">
 
----
+| 印 | 项目 · Projeto | 描述 · Descrição | 技术 |
+|:---:|---|---|---|
+| 一 | 🎨 [Portfolio](https://github.com/ViCarolArt) | Meu portfólio pessoal | `HTML` `CSS` `JS` |
+| 二 | 🐉 [Pokémon Bootstrap](https://github.com/ViCarolArt) | Site temático Pokémon | `Bootstrap` |
+| 三 | ☕ [Cafeteria jQuery](https://github.com/ViCarolArt) | Cardápio interativo | `jQuery` |
+| 四 | 🌸 [Landing Page](https://github.com/ViCarolArt) | Projeto responsivo | `HTML` `CSS` |
+| 五 | 📖 [Estudos DSM](https://github.com/ViCarolArt) | Exercícios e desafios | `Diversas` |
 
-# 📈 Contribuições
+<sub>troque os links pelas URLs reais de cada repositório</sub>
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ViCarolArt&bg_color=0d1117&color=ff4ecd&line=ff0080&point=ffffff&area=true&hide_border=true"/>
-</p>
+</div>
 
----
+<div align="center">🏮 ────────────── 卷 · 肆 ────────────── 🏮</div>
 
-# 🏆 Conquistas
+## 数据 · Stats
 
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=ViCarolArt&theme=radical&no-frame=true&margin-w=10&row=1"/>
-</p>
+<div align="center">
 
----
+<img height="165em" src="https://github-readme-stats.vercel.app/api?username=ViCarolArt&show_icons=true&hide_border=true&bg_color=0a0a0f&title_color=ff1e6f&icon_color=ff1e6f&text_color=f5e9e2" alt="GitHub stats"/>
+<img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ViCarolArt&layout=compact&hide_border=true&bg_color=0a0a0f&title_color=ff1e6f&text_color=f5e9e2" alt="Top languages"/>
 
-# 🏮 Contato
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=ViCarolArt&bg_color=0a0a0f&color=ff1e6f&line=ff1e6f&point=ffffff&area=true&hide_border=true" alt="activity graph" width="90%"/>
 
-<p align="center">
+</div>
+
+<div align="center">🏮 ────────────── 卷 · 伍 ────────────── 🏮</div>
+
+## 联系 · Contato
+
+<div align="center">
 
 <a href="mailto:carolineestudando@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-ff0080?style=for-the-badge&logo=gmail&logoColor=white"/>
+<img src="https://img.shields.io/badge/Gmail-000000?style=for-the-badge&logo=gmail&logoColor=FF1E6F" alt="Gmail"/>
 </a>
-
 <a href="https://www.linkedin.com/in/vitoria-caroline-20532b269">
-<img src="https://img.shields.io/badge/LinkedIn-ff4ecd?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=FF1E6F" alt="LinkedIn"/>
 </a>
-
 <a href="https://github.com/ViCarolArt">
-<img src="https://img.shields.io/badge/GitHub-0d1117?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=FF1E6F" alt="GitHub"/>
 </a>
 
-</p>
+</div>
 
----
+<br>
 
-<p align="center">
+<div align="center">
+<img src="https://img.shields.io/badge/印-此卷完-ff1e6f?style=flat-square&labelColor=0a0a0f" alt="seal-end"/>
+</div>
 
-## 🌸 Code • Coffee • Create 🌸
-
-*"Code like a dragon, design like a dream."*
-
-</p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:3b1515,50:6b2424,100:8c2f2f&height=120&section=footer"/>
-</p>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff1e6f,50:5c1030,100:0a0a0f&height=120&section=footer" alt="footer" width="100%"/>
